@@ -32,7 +32,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
 	go.temporal.io/api v1.64.4
-	go.temporal.io/sdk v1.52.0
+	go.temporal.io/sdk v1.53.0
 	go.yaml.in/yaml/v4 v4.0.0
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
