@@ -34,7 +34,7 @@ require (
 	go.temporal.io/api v1.64.4
 	go.temporal.io/sdk v1.52.0
 	go.yaml.in/yaml/v4 v4.0.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
 
