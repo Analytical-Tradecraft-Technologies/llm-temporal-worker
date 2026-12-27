@@ -1,6 +1,6 @@
 # Dependency Baseline
 
-Toolchain checked: 2026-11-15. Module versions are not recorded here.
+Toolchain checked: 2026-12-27. Module versions are not recorded here.
 
 This document records the reviewed Go toolchain, what each direct Go module is
 for, and how dependencies are upgraded. It does not record module versions:
@@ -14,9 +14,9 @@ allowed to leak into the `llm` package.
 | Component | Selection | Source and notes |
 | --- | --- | --- |
 | Go module language | `go 1.26` | The module declares the Go 1.26 language/toolchain line. |
-| Current patch at baseline | `go1.26.11` | [Go release history](https://go.dev/doc/devel/release), checked 2026-11-15. |
+| Current patch at baseline | `go1.26.12` | [Go release history](https://go.dev/doc/devel/release), checked 2026-12-27. |
 | Minimum bootstrap for Go 1.26 | `go1.24.6` | [Go 1.26 release notes](https://go.dev/doc/go1.26), checked 2026-07-13. |
-| Local version hint | `.go-version` = `1.26.11` | CI and the container use the reviewed Go 1.26.11 patch through `actions/setup-go`. |
+| Local version hint | `.go-version` = `1.26.12` | CI and the container use the reviewed Go 1.26.12 patch through `actions/setup-go`. |
 
 The architecture tests keep the patch rows above aligned with
 `golang/.go-version`, so a Go patch upgrade updates this table in the same
@@ -166,7 +166,7 @@ module graph, including indirect dependencies. A baseline exception does not
 narrow that scanner input; it only limits which already-reported trace may be
 accepted after the scan.
 
-The module tracks `govulncheck` at `v1.7.0` as a Go tool and runs it with the
+The module tracks `govulncheck` at `v1.11.0` as a Go tool and runs it with the
 reviewed Go toolchain selected by CI. Its JSON parser retains unique
 `GO-*` finding identifiers and a fail-closed internal trace scope without
 retaining raw trace data. A `vulnerability_exceptions` entry is valid only when
